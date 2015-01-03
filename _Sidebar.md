@@ -1,4 +1,4 @@
-## Home
+## [Home](https://github.com/drummerBRIT/RoomBreaker/wiki)
 ### Design
 [Design Doc](https://github.com/drummerBRIT/RoomBreaker/wiki/Design-Doc)
 ### Development
