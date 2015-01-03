@@ -1,1 +1,1 @@
-&copy William Vickery 2015
+Copyright William Vickery 2015
