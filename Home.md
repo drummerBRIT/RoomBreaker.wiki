@@ -5,4 +5,4 @@ This is a project for me to work on creating clean code, and work on a simple ga
 * [Design Doc](https://github.com/drummerBRIT/RoomBreaker/wiki/Design-Doc)
 
 ## Development Pages
-* Coding Conventions[Coding Conventions](https://github.com/drummerBRIT/RoomBreaker/wiki/Coding-Conventions)
+* [Coding Conventions](https://github.com/drummerBRIT/RoomBreaker/wiki/Coding-Conventions)
