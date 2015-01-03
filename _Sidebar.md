@@ -1,5 +1,5 @@
 ## Home
 ### Design
-Design Doc
+[Design Doc](https://github.com/drummerBRIT/RoomBreaker/wiki/Design-Doc)
 ### Development
-Coding Conventions
+[Coding Conventions](https://github.com/drummerBRIT/RoomBreaker/wiki/Coding-Conventions)
